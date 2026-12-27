@@ -13,6 +13,8 @@
 | **Minimum Requirement** | Android 8.0 (Oreo) or higher |
 | **Cost & Ads** | Free to test, no ads |
 | **Support & Feedback** | monedger.prodise@gmail.com |
+| **Official Website** | [pro-dise.github.io](https://pro-dise.github.io) |
+| **Privacy Policy** | [View Privacy Policy](https://pro-dise.github.io/privacy.html) |
 
 ---
 
